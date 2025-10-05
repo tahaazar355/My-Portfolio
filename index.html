@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taha Azhar - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+
+  <nav class="navbar fade-in">
+    <div class="nav-logo">
+      <h2><span style="color: var(--accent);">Taha</span> Azhar</h2>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="objective.html">Objective</a></li>
+      <li><a href="summary.html">Summary</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-buttons">
+      <button id="theme-toggle" class="btn-dark" aria-label="Toggle Theme">🌙</button>
+      <button class="btn-menu" onclick="toggleMenu()" aria-label="Open Menu">☰</button>
+    </div>
+  </nav>
+
+  
+  <header class="fade-in profile-header" id="home">
+    <img src="./images/Profile.jpg" alt="Profile picture of Taha Azhar" class="profile-pic" />
+    <div class="header-text">
+      <h1>Hello, I'm <span style="color: var(--accent);">Taha Azhar</span></h1>
+      <p>Full Stack Developer | Mobile App Developer | Creative Video Editor</p>
+      <a href="resume/Resume_Taha Azhar.pdf" download class="btn-download">📄 Download Resume</a>
+    </div>
+  </header>
+
+  <section class="card fade-in">
+    <h2>🎯Career Objective</h2>
+    <p>
+      To gain hands-on experience and develop professional skills in a forward-thinking organization that fosters innovation, learning, and growth. My goal is to contribute impactful solutions using my technical knowledge and creativity.
+    </p>
+  </section>
+
+  <section class="card fade-in">
+    <h2>👨‍💻Professional Summary</h2>
+    <p>
+      Passionate <strong>Software Engineering student</strong> with a strong background in building scalable and user-friendly web & mobile applications. Proficient in modern frameworks such as
+      <strong>React.js</strong>, <strong>Node.js</strong>, <strong>PHP</strong>, and <strong>Flutter</strong>. Focused on crafting smooth UI/UX designs and delivering performance-driven, responsive digital experiences.
+    </p>
+  </section>
+
+  <section class="card fade-in">
+    <h2>🛠️ Technical & Soft Skills</h2>
+    <ul class="skills-list">
+      <li><strong>Front-End:</strong> React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap</li>
+      <li><strong>Back-End:</strong> Node.js, PHP, ASP.NET (MVC), C#</li>
+      <li><strong>Database:</strong> MySQL, MongoDB, Firebase</li>
+      <li><strong>Mobile Development:</strong> Flutter, Dart</li>
+      <li><strong>Design & UI/UX:</strong> Figma, Wireframing, Prototyping, Adobe XD</li>
+      <li><strong>Version Control:</strong> Git, GitHub, Azure Repos</li>
+      <li><strong>Soft Skills:</strong> Communication, Leadership, Problem-Solving, Team Collaboration</li>
+    </ul>
+  </section>
+
+  <section class="card fade-in">
+    <h2>🚀Featured Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Fitness Tracker Website</h3>
+        <p>
+          Developed a dynamic fitness tracking platform using <strong>React.js</strong> & <strong>MongoDB</strong>. Features include personalized dashboards, workout logs, and real-time progress analytics.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Tasty Bites Restaurant</h3>
+        <p>
+          A fully responsive restaurant website built with <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>. Includes category filtering, animations, and mobile-optimized design.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Task Manager App</h3>
+        <p>
+          A <strong>React.js</strong> & <strong>Node.js</strong>-based task manager with notifications, analytics dashboard, dark mode, and file attachments support.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card fade-in">
+    <h2>🏆 Achievements & Highlights</h2>
+    <ul>
+      <li>Completed Software Development Internship at <strong>DevelopersHub Corporation</strong>.</li>
+      <li>Built a Pharmacy Simulation App in <strong>Scratch MIT</strong>.</li>
+      <li>Developed Task Management System with analytics & collaboration tools.</li>
+    </ul>
+  </section>
+
+  <section class="card fade-in" id="contact">
+    <h2>📞 Get in Touch</h2>
+    <ul>
+      <li><strong>Phone:</strong> <a href="tel:+923408657089">+92-3408657089</a></li>
+      <li><strong>Email:</strong> <a href="mailto:tahaazar758@gmail.com">tahaazar758@gmail.com</a></li>
+      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/tahaazhar2" target="_blank">@tahaazhar2</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/tahaazar355" target="_blank">github.com/tahaazar</a></li>
+      <li><strong>Location:</strong> Karachi, Pakistan</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 <strong>Taha Azhar</strong>. All rights reserved. | Designed with 💙 and React-inspired style</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

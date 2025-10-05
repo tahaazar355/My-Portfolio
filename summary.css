@@ -1,0 +1,173 @@
+:root {
+    --bg-color: #070c1b;
+    --card-color: #141b2d;
+    --accent-color: #00eaff;
+    --text-color: #ffffff;
+    --muted-text: #a0aec0;
+    --shadow-glow: 0 0 25px rgba(0, 234, 255, 0.25);
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(180deg, #050a18, #0a1428);
+    color: var(--text-color);
+    min-height: 100vh;
+    line-height: 1.7;
+    padding-bottom: 60px;
+  }
+  
+  .navbar {
+    background-color: #0d1326;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  .back-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  .back-link:hover {
+    color: #fff;
+    text-shadow: 0 0 15px var(--accent-color);
+  }
+  
+  .card {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border-radius: 18px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    max-width: 900px;
+    box-shadow: var(--shadow-glow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 1.2s ease forwards;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 35px rgba(0, 234, 255, 0.4);
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  p {
+    color: var(--muted-text);
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    text-align: justify;
+  }
+  
+  ul {
+    margin-left: 20px;
+    list-style-type: "⚡ ";
+  }
+  
+  li {
+    color: var(--muted-text);
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+  }
+  
+  li:hover {
+    color: var(--accent-color);
+  }
+  
+  .quote-section {
+    text-align: center;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 18px;
+    padding: 40px 25px;
+    max-width: 800px;
+    box-shadow: var(--shadow-glow);
+  }
+  
+  blockquote {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+  }
+  
+  blockquote span {
+    display: block;
+    color: var(--muted-text);
+    font-size: 0.95rem;
+  }
+  
+  footer {
+    text-align: center;
+    color: var(--muted-text);
+    margin-top: 60px;
+    font-size: 0.95rem;
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeIn 1.5s ease forwards;
+  }
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #0a1124;
+  }
+  
+  @media (max-width: 768px) {
+    .card {
+      padding: 25px;
+      margin: 25px 15px;
+    }
+  
+    h2 {
+      font-size: 1.5rem;
+    }
+  
+    p, li {
+      font-size: 1rem;
+    }
+  
+    .back-link {
+      font-size: 1rem;
+    }
+  }
+  

@@ -1,0 +1,138 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0f1c;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  
+ 
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    background: #111827;
+    padding: 15px 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .back-link {
+    text-decoration: none;
+    color: #00e0ff;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+  
+  .back-link:hover {
+    color: #00ffff;
+    text-shadow: 0 0 10px #00e0ff;
+  }
+  
+  .card {
+    background: #1b2233;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px auto;
+    width: 80%;
+    max-width: 900px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.15);
+  }
+  
+  .card h2 {
+    color: #00e0ff;
+    margin-bottom: 15px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+  }
+  
+  .card p {
+    color: #cfd8e3;
+    font-size: 15px;
+    text-align: justify;
+  }
+  
+  .card ul {
+    color: #dbeafe;
+    padding-left: 25px;
+  }
+  
+  .card li {
+    margin-bottom: 10px;
+  }
+  
+  .quote-section {
+    background: linear-gradient(135deg, #1b2233, #141b2d);
+    border-left: 4px solid #00e0ff;
+    border-radius: 20px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    width: 80%;
+    max-width: 900px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.1);
+  }
+  
+  .quote-section blockquote {
+    font-size: 18px;
+    font-style: italic;
+    color: #e0f7fa;
+    text-align: center;
+    margin: 0;
+  }
+  
+  .quote-section span {
+    display: block;
+    text-align: right;
+    color: #00e0ff;
+    font-size: 15px;
+    margin-top: 10px;
+  }
+ 
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: #94a3b8;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 14px;
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .card, .quote-section {
+      width: 90%;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 20px;
+    }
+    .quote-section blockquote {
+      font-size: 16px;
+    }
+  }
+  
